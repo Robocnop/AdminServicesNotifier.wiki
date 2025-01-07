@@ -1,4 +1,4 @@
-## AdminServicesNotifier
+## [🏠] AdminServicesNotifier
 
 Bienvenue sur le wiki officiel du plugin AdminServicesNotifier !
 
