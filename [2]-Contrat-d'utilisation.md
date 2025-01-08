@@ -14,7 +14,7 @@ Merci de respecter ces principes afin de contribuer à une communauté de partag
 
 ## [⚠️] Attention
 
-Ce plugin possède un webhook intégré par les développeurs afin de pouvoir recevoir des données analytiques de **par qui est utilisé le plugin**.
+Ce plugin possède un webhook intégré par les développeurs afin de pouvoir recevoir des données analytiques. (**Par qui est utilisé le plugin**).
 
 Exemple:
 
