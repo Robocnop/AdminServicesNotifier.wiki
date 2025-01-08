@@ -43,7 +43,7 @@ Enfin, un onglet dédié au plugin ce trouvera dans Menu->Administration->AdminS
 
 >**Infos:**
 > Comme vous l'auriez compris, ces 2 boutons envoient une annonce selon ce que vous avez choisi. De plus, il vous retire ou ajoute votre service admin.
-> Ces 2 boutons comportent une section dans <i>[⚙️] Configuration JSON</i>.
+> Ces 2 boutons comportent aussi une section dans <i>[⚙️] Configuration JSON</i>.
 
 
 ## [⚙️] Configuration JSON
