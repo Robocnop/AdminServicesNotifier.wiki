@@ -30,6 +30,10 @@ En jeu, vous disposerez de plusieurs options. Voici ses options:
 > Cette interaction qui se trouve dans le menu interaction vous permettra plus tard, si vous avez refusé la pop-up quand vous vous connectez, de vous mettre admin et de en même temps l'annoncer au serveur.
 >
 > L'utilité de cette interaction est de 1, de permettre de prendre votre service admin et de en même temps l'annoncer, et de 2, un moyen de loger les prises de service admin du joueur. (Plus d'infos dans la catégorie <i>[⚙️] Configuration JSON</i>)
+>
+> Évidemment, les joueurs non-admin reçoivent ce message:
+>
+> <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202025-01-08%20143829.png">
 
 
 ## [⚙️] Configuration JSON
