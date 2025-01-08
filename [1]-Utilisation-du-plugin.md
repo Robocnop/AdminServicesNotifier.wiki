@@ -61,6 +61,10 @@ Ensuite, une fois générée, la config dispose de base de 3 choses :
  
 -> <i>Des développeurs du plugin</i>
 
+-> Image explicative
+
+<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202025-01-06%20200116.png">
+
 - Le webhook qui va log la connexion des admins sur le serveur
 
 -> <i>Ce webhook est idéal afin de pouvoir mettre en place un système de quota pour votre équipe de modérateur / Admin</i>
@@ -68,3 +72,5 @@ Ensuite, une fois générée, la config dispose de base de 3 choses :
 - Le webhook qui va log quand un admin a activé son service admin avec les Onglets/Intéraction/Pop-up du plugin
 
 -> <i>Ce webhook est idéal afin de pouvoir mettre en place un système de quota pour votre équipe de modérateur / Admin</i>
+
+Vous n'avez plus besoin que de mettre votre lien webhook à la place des liens déjà générés de base et de configurer par **TRUE** ou **FALSE** la créditation des développeurs. (True = activé | False = désactivé)
