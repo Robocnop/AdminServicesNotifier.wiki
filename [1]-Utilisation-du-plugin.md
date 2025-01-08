@@ -18,6 +18,8 @@ En jeu, vous disposerez de plusieurs options. Voici ses options.
 > Cette pop-up apparaîtra quand le joueur admin se connectera au serveur, elle lui demande s'il veut ou non devenir admin. Cette requête annoncera au serveur en jeu si l'admin a appuyé sur oui.
 > 
 > Exemple:
+>
+>
 > <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202024-09-14%20211348.png">
 
 
