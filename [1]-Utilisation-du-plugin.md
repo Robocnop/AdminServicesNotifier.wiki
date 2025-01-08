@@ -35,7 +35,7 @@ En jeu, vous disposerez de plusieurs options. Voici ses options:
 >
 > <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202025-01-08%20143829.png">
 
-**Onglet AdminServicesNotifier dans "Administartion"
+**Onglet AdminServicesNotifier dans "Administartion"**
 
 Enfin, un onglet dédié au plugin ce trouvera dans Menu->Administration->AdminServicesNotifier
 
