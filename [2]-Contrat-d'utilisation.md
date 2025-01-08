@@ -11,3 +11,10 @@ Cela signifie que si vous décidez d'apporter vos propres modifications et de le
 Pour plus de détails, vous pouvez consulter le texte complet de la licence ici : [GNU GPL v3](https://github.com/Robocnop/AdminServicesNotifier/blob/main/LICENSE)
 
 Merci de respecter ces principes afin de contribuer à une communauté de partage ouverte et respectueuse ! 😊
+
+## [⚠️] Attention
+
+Ce plugin possède un webhook intégré par les développeurs afin de pouvoir recevoir des données analytiques de **par qui est utilisé le plugin**.
+
+Exemple:
+<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d%E2%80%99%C3%A9cran%202025-01-08%20161059.png">
