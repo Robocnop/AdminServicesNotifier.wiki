@@ -47,3 +47,10 @@ Enfin, un onglet dédié au plugin ce trouvera dans Menu->Administration->AdminS
 
 
 ## [⚙️] Configuration JSON
+
+Le plugin dispose d'une config en.JSON qui est modifiable selon vos envies.
+Je vais parcourir avec vous cette config.
+
+<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d%E2%80%99%C3%A9cran%202025-01-08%20145130.png">
+
+Tout d'abord,
