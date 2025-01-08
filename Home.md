@@ -1,17 +1,17 @@
-- https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B0%5D-Accueil
+- [1](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B0%5D-Accueil)
   
-  - https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B0%5D-Accueil#-adminservicesnotifier
+  - [[🏠] AdminServicesNotifier](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B0%5D-Accueil#-adminservicesnotifier)
 
-- https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin
+- [2](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin)
 
-  - https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-t%C3%A9l%C3%A9chargement-du-plugin-et-installation-sur-votre-serveur
+  - [[[⬇️] Téléchargement du plugin et installation sur votre serveur](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-t%C3%A9l%C3%A9chargement-du-plugin-et-installation-sur-votre-serveur)](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-t%C3%A9l%C3%A9chargement-du-plugin-et-installation-sur-votre-serveur)
 
-  - https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-options-en-jeu
+  - [[[✔️] Options en jeu](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-options-en-jeu)](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-options-en-jeu)
 
-  - https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-configuration-json
+  - [[[⚙️] Configuration JSON](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-configuration-json)](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#%EF%B8%8F-configuration-json)
 
-  - https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#-note-de-fin
+  - [[[🔚] Note de fin](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#-note-de-fin)](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B1%5D-Utilisation-du-plugin#-note-de-fin)
 
-- https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B2%5D-Contrat-d'utilisation
+- [3](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B2%5D-Contrat-d'utilisation)
 
-- https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B3%5D-Q&A-(Questions-and-Answers)
+- [4](https://github.com/Robocnop/AdminServicesNotifier/wiki/%5B3%5D-Q&A-(Questions-and-Answers))
