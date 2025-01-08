@@ -8,4 +8,11 @@ Ensuite, mettez le dans votre dossier plugins et le tour est joué !
 
 ## [✔️] Options en jeu
 
+En jeu, vous disposerez de plusieurs options. Voici ses options.
+
+**Pop-up Service admin (Connexion serveur)**
+
+<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202024-09-14%20210923.png">
+
+
 ## [⚙️] Configuration JSON
