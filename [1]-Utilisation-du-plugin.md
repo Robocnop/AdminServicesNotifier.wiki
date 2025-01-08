@@ -8,7 +8,7 @@ Ensuite, mettez le dans votre dossier plugins et le tour est joué !
 
 ## [✔️] Options en jeu
 
-En jeu, vous disposerez de plusieurs options. Voici ses options.
+En jeu, vous disposerez de plusieurs options. Voici ses options:
 
 **Pop-up Service admin (Connexion serveur)**
 
