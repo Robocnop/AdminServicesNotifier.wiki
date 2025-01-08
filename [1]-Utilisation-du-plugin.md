@@ -63,6 +63,8 @@ Ensuite, une fois générée, la config dispose de base de 3 choses :
 
 - Le webhook qui va log la connexion des admins sur le serveur
 
+-> <i>Ce webhook est idéal afin de pouvoir mettre en place un système de quota pour votre équipe de modérateur / Admin</i>
+
 - Le webhook qui va log quand un admin a activé son service admin avec les Onglets/Intéraction/Pop-up du plugin
 
 -> <i>Ce webhook est idéal afin de pouvoir mettre en place un système de quota pour votre équipe de modérateur / Admin</i>
