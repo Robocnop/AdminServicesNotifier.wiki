@@ -65,6 +65,8 @@ Ensuite, une fois générée, la config dispose de base de 3 choses :
 
 <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202025-01-06%20200116.png">
 
+<i>Seul les admins voient ce message<i>
+
 
 ***
 
