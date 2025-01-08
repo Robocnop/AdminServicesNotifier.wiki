@@ -53,4 +53,4 @@ Je vais parcourir avec vous cette config.
 
 <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d%E2%80%99%C3%A9cran%202025-01-08%20145130.png">
 
-Tout d'abord,
+Tout d'abord, cette config se trouve dans le dossier plugin->AdminServicesNotifier. (Le dossier AdminServicesNotifier sera généré lors du lancement du serveur si le fichier **AdminServicesNotifier.dll** se trouve dans votre dossier plugin)
