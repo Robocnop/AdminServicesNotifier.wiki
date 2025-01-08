@@ -82,5 +82,11 @@ Ensuite, une fois générée, la config dispose de base de 3 choses :
 <i>Ce webhook est idéal afin de pouvoir mettre en place un système de quota pour votre équipe de modérateur / Admin</i>
 
 
+***
+
 
 Vous n'avez plus besoin que de mettre votre lien webhook à la place des liens déjà générés de base et de configurer par **TRUE** ou **FALSE** la créditation des développeurs. (True = activé | False = désactivé)
+
+## [🔚] Note de fin
+
+Voilà, le plugin est enfin prêt et configuré ! Si vous avez des questions, n'hésitez pas à aller consulter la section **Q&A** d'abord avant de me ping sur Discord. Merci ;)
