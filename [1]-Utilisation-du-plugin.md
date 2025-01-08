@@ -57,7 +57,8 @@ Tout d'abord, cette config se trouve dans le dossier plugin->AdminServicesNotifi
 
 Ensuite, une fois générée, la config dispose de base de 3 choses :
 
-- Les crédits 
+- Les crédits
+ 
 <i>Des développeurs du plugin</i>
 
 - Le webhook qui va log la connexion des admins sur le serveur
