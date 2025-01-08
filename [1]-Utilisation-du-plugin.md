@@ -54,3 +54,13 @@ Je vais parcourir avec vous cette config.
 <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d%E2%80%99%C3%A9cran%202025-01-08%20145130.png">
 
 Tout d'abord, cette config se trouve dans le dossier plugin->AdminServicesNotifier. (Le dossier AdminServicesNotifier sera généré lors du lancement du serveur si le fichier **AdminServicesNotifier.dll** se trouve dans votre dossier plugin)
+
+Ensuite, une fois générée, la config dispose de base de 3 choses :
+
+- Les crédits 
+<i>Des développeurs du plugin</i>
+
+- Le webhook qui va log la connexion des admins sur le serveur
+
+- Le webhook qui va log quand un admin a activé son service admin avec les Onglets/Intéraction/Pop-up du plugin
+<i>Ce webhook est idéal afin de pouvoir mettre en place un système de quota pour votre équipe de modérateur / Admin</i>
