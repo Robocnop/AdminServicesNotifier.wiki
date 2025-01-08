@@ -22,5 +22,9 @@ En jeu, vous disposerez de plusieurs options. Voici ses options.
 >
 > <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202024-09-14%20211348.png">
 
+**Ce mettre admin via le menu interaction**
+
+<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202025-01-08%20142951.png">
+
 
 ## [⚙️] Configuration JSON
