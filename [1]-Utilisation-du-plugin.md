@@ -21,6 +21,7 @@ En jeu, vous disposerez de plusieurs options. Voici ses options:
 >
 >
 > <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202024-09-14%20211348.png">
+>
 > <i>Plugin affiche le pseudo steam de l'Admin afin de ne pas révéler son personnage en jeu</i>
 
 **Ce mettre admin via le menu interaction**
