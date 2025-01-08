@@ -41,5 +41,9 @@ Enfin, un onglet dédié au plugin ce trouvera dans Menu->Administration->AdminS
 
 <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202024-09-14%20211324.png">
 
+>**Infos:**
+> Comme vous l'auriez compris, ces 2 boutons envoient une annonce selon ce que vous avez choisi. De plus, il vous retire ou ajoute votre service admin.
+> Ces 2 boutons comportent une section dans <i>[⚙️] Configuration JSON</i>.
+
 
 ## [⚙️] Configuration JSON
