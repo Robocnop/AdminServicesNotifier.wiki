@@ -1,3 +1,15 @@
-Doc Officielle du plugin
+# 📖 Doc Officielle du plugin AdminServicesNotifier
 
-(Le wiki n'est plus à jour)
+Bienvenue ! Ce wiki est à jour pour la **version 2.2.0**.
+
+## Sommaire
+
+* **[[🏠] Accueil]([0]-Accueil)** — Présentation du plugin
+* **[[📘] Utilisation du plugin]([1]-Utilisation-du-plugin)** — Installation, commandes, configuration
+* **[[⚖️] Contrat d'utilisation]([2]-Contrat-d'utilisation)** — Licence GNU GPLv3
+* **[[❓] Q&A]([3]-Q&A-(Questions-and-Answers))** — Questions fréquentes
+
+## Liens utiles
+
+* [Dernière version (Releases)](https://github.com/Robocnop/AdminServicesNotifier/releases)
+* [Dépendances ModKit & AAMenu](https://github.com/Aarnow/NovaLife_ModKit-Releases/releases)

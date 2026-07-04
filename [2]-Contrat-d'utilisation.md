@@ -14,9 +14,6 @@ Merci de respecter ces principes afin de contribuer à une communauté de partag
 
 ## [⚠️] Attention
 
-Ce plugin possède un webhook intégré par les développeurs afin de pouvoir recevoir des données analytiques. (**Par qui est utilisé le plugin**).
+Les anciennes versions (1.x) du plugin possédaient un webhook intégré par les développeurs afin de recevoir des données analytiques (**par qui est utilisé le plugin**).
 
-Exemple visuel:
-
-
-<img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d%E2%80%99%C3%A9cran%202025-01-08%20161059.png">
+**Depuis les versions 2.x, ce webhook analytique a été retiré** : le plugin n'envoie plus aucune donnée aux développeurs. Les seuls webhooks utilisés sont ceux que **vous** configurez dans votre `config.json`. La seule requête externe est la vérification de mise à jour vers l'API GitHub (désactivable via `CheckForUpdates: false`).
