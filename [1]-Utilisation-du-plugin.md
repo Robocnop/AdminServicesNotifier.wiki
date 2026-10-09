@@ -4,7 +4,7 @@ Tout d'abord, pour l'installer, téléchargez le fichier [AdminServicesNotifier.
 
 Ensuite, mettez-le dans votre dossier plugins et le tour est joué !
 >**Important:**
-> N'oubliez pas de télécharger les 2 dépendances de ModKit (AAMenu.dll, ModKit.dll). Pour les télécharger, veuillez [cliquer ici](https://github.com/Aarnow/NovaLife_ModKit-Releases/releases).
+> N'oubliez pas de télécharger les 2 dépendances de ModKit (AAMenu.dll, ModKit.dll). Pour les télécharger, veuillez [cliquer ici](https://github.com/emilenkz/NovaLife_ModKit-Releases/releases).
 
 >**Astuce (depuis la v2.2.0):**
 > Au démarrage du serveur, le plugin vérifie automatiquement si une version plus récente est disponible sur GitHub. Si c'est le cas, un avertissement s'affiche dans la console avec le lien de téléchargement.
@@ -34,7 +34,7 @@ En jeu, vous disposerez de plusieurs options. Voici ces options :
 >
 > <img src="https://github.com/Robocnop/AdminServicesNotifier/blob/main/Images/Capture%20d'%C3%A9cran%202024-09-14%20211348.png">
 >
-> <i>Le plugin affiche le pseudo Steam de l'Admin afin de ne pas révéler son personnage en jeu</i>
+> <i>Le plugin affiche le nom de compte de l'Admin afin de ne pas révéler son personnage en jeu</i>
 
 **Se mettre admin via le menu interaction**
 
@@ -68,11 +68,11 @@ Résultat : **aucune prise de service ne peut échapper aux logs Discord**.
 
 La config se trouve dans `Plugins/AdminServicesNotifier/config.json`. (Le dossier est généré au lancement du serveur si `AdminServicesNotifier.dll` se trouve dans votre dossier plugins.)
 
-Voici la config générée par défaut (v2.2.0) :
+Voici la config générée par défaut (v2.3.0) :
 
 ```json
 {
-  "ConfigVersion": "2.2.0",
+  "ConfigVersion": "2.3.0",
   "AdminLoginWebhookUrl": "URL_ICI",
   "AdminUseServiceAdminWebhookUrl": "URL_ICI",
   "AllowPlayerToSeeAdmin": true,

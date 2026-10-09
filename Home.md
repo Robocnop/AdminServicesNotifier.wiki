@@ -1,6 +1,6 @@
 # 📖 Doc Officielle du plugin AdminServicesNotifier
 
-Bienvenue ! Ce wiki est à jour pour la **version 2.2.0**.
+Bienvenue ! Ce wiki est à jour pour la **version 2.3.0**.
 
 ## Sommaire
 
@@ -12,4 +12,4 @@ Bienvenue ! Ce wiki est à jour pour la **version 2.2.0**.
 ## Liens utiles
 
 * [Dernière version (Releases)](https://github.com/Robocnop/AdminServicesNotifier/releases)
-* [Dépendances ModKit & AAMenu](https://github.com/Aarnow/NovaLife_ModKit-Releases/releases)
+* [Dépendances ModKit & AAMenu](https://github.com/emilenkz/NovaLife_ModKit-Releases/releases)

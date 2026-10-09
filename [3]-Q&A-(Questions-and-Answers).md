@@ -21,5 +21,8 @@ R : Corrigé depuis la v2.2.0 — le verrou se libère automatiquement après 2 
 **Q : Le serveur n'a pas accès à Internet, le plugin fonctionne-t-il ?**
 R : Oui. La vérification de mise à jour échoue silencieusement (simple message en console) et n'affecte pas le reste du plugin. Vous pouvez la désactiver avec `CheckForUpdates: false`.
 
+**Q : Le plugin ne se charge plus après une mise à jour de Nova-Life.**
+R : Vérifiez d'abord que vous avez la dernière version du plugin **et** de ModKit / AAMenu. Si le problème persiste, ouvrez une issue avec le log de la console du serveur.
+
 **Q : J'ai trouvé un bug / j'ai une idée d'amélioration.**
 R : Ouvrez une [issue sur GitHub](https://github.com/Robocnop/AdminServicesNotifier/issues), ou proposez directement une pull request.
